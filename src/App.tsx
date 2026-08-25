@@ -43,11 +43,11 @@ function App() {
             
             <div className="mb-6">
               <label className="block text-sm font-medium mb-2">Resume PDF/Docx</label>
-              <div className="border-2 border-dashed border-slate-300 rounded-lg p-8 flex flex-col items-center justify-center bg-slate-50 hover:bg-slate-100 transition-colors cursor-pointer">
+              <label className="border-2 border-dashed border-slate-300 rounded-lg p-8 flex flex-col items-center justify-center bg-slate-50 hover:bg-slate-100 transition-colors cursor-pointer block">
                 <Upload className="w-8 h-8 text-slate-400 mb-2" />
-                <span className="text-sm text-slate-600">Click to upload resume</span>
-                <input type="file" className="hidden" onChange={(e) => setFile(e.target.files?.[0] || null)} />
-              </div>
+                <span className="text-sm text-slate-600">Click to upload resume (PDF/Docx)</span>
+                <input type="file" accept=".pdf,.docx" className="hidden" onChange={(e) => setFile(e.target.files?.[0] || null)} />
+              </label>
               {file && <div className="mt-2 text-sm text-green-600 flex items-center"><CheckCircle className="w-4 h-4 mr-1"/> {file.name} uploaded</div>}
             </div>
             
